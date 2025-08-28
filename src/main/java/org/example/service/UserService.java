@@ -32,11 +32,7 @@ public class UserService {
     }
 
     public void update(Long id, User user) {
-        User existingUser = userDao.findById(id);
-        if (existingUser != null) {
-            existingUser.setName(user.getName());
-            existingUser.setEmail(user.getEmail());
-            userDao.save(existingUser);
-        }
+      userDao.save(user);
     }
 }
+
